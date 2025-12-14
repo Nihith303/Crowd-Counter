@@ -13,7 +13,7 @@
     ```
 2.  **Run the Script**:
     ```bash
-    python main.py
+    python app.py
     ```
 
 ## Verification
