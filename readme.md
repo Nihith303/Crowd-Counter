@@ -1,7 +1,7 @@
 # Human Detection Walkthrough
 
 ## Prerequisities
-- Python 3.8+
+- Python 3.11.xx
 - Webcam connected.
 
 ## Steps to Run
